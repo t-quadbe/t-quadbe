@@ -175,7 +175,7 @@
 
 .sub_page_line {
     margin-top: 1.6rem;
-    border-top: 1.5px solid var(--gray-e5);
+    border-top: 1px solid var(--gray-e5);
 }
 
 /* 상단 유의사항 */
